@@ -1,0 +1,12 @@
+{
+  "name": "verivotex-frontend",
+  "version": "1.0.0",
+  "description": "Verifiable Digital Voting System — Frontend",
+  "scripts": {
+    "build": "echo 'Static site — no build step needed'",
+    "dev": "npx serve . -p 5000"
+  },
+  "keywords": ["voting", "blockchain", "sha256"],
+  "author": "",
+  "license": "ISC"
+}
